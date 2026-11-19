@@ -26,6 +26,10 @@ endif
 PRODUCT_USE_SCUDO := false
 PRODUCT_DISABLE_SCUDO := true
 
+# Disable UFFD GC
+OVERRIDE_ENABLE_UFFD_GC := false
+PRODUCT_ENABLE_UFFD_GC := false
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay \
