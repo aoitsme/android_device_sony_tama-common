@@ -22,6 +22,10 @@ else
 $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 endif
 
+# Disable Scudo
+PRODUCT_USE_SCUDO := false
+PRODUCT_DISABLE_SCUDO := true
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay \
