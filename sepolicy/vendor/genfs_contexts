@@ -1,4 +1,7 @@
-genfscon sysfs /devices/virtual/input/input4/chip_pow    u:object_r:sysfs_camera:s0
+# Sony RGBC-IR sensor (tcs3490). genfscon cannot use wildcards, so this is
+# only an early-boot fallback for the current input device number; the
+# authoritative labeling for all of its attributes is in file_contexts.
+genfscon sysfs /devices/virtual/input/input3/chip_pow    u:object_r:sysfs_camera:s0
 
 genfscon sysfs /devices/platform/soc/soc:fpc1145		u:object_r:sysfs_fingerprint:s0
 
