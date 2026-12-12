@@ -65,7 +65,7 @@ on init
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq 0
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_load 0
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/pl 0
-    write /sys/devices/system/cpu/cpu4cpufreq/scaling_min_freq 825000
+    write /sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq 825000
 
     # Set default UClamp value
     write /proc/sys/kernel/sched_util_clamp_min 128
