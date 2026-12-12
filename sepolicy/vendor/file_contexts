@@ -69,6 +69,15 @@
 /dev/socket/cammw_excal:ipc:9000		u:object_r:hal_camera_somc_socket:s0
 /dev/socket/cammw_excal:ipc:9001		u:object_r:hal_camera_somc_socket:s0
 
+# Sony RGBC-IR sensor (tcs3490), accessed by the camera HAL through the
+# rgbcir_sensor symlink created by the driver in /sys/devices/virtual/input/.
+/sys/devices/virtual/input/rgbcir_sensor/chip_pow		u:object_r:sysfs_camera:s0
+/sys/devices/virtual/input/rgbcir_sensor/chip_id		u:object_r:sysfs_camera:s0
+/sys/devices/virtual/input/rgbcir_sensor/als_.*			u:object_r:sysfs_camera:s0
+/sys/devices/virtual/input/input[0-9]+/chip_pow			u:object_r:sysfs_camera:s0
+/sys/devices/virtual/input/input[0-9]+/chip_id			u:object_r:sysfs_camera:s0
+/sys/devices/virtual/input/input[0-9]+/als_.*			u:object_r:sysfs_camera:s0
+
 # Shell scripts
 /(vendor|system/vendor)/bin/init\.qcom\.msim\.sh        u:object_r:init-qcom-msim-sh_exec:s0
 
