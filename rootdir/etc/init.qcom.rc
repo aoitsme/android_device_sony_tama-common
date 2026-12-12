@@ -1517,7 +1517,7 @@ service vendor.somc.hardware.camera-provider-1-0 /vendor/bin/hw/vendor.somc.hard
     user cameraserver
     group camera audio input drmrpc oem_2993 oem_2996
     ioprio rt 4
-    capabilities SYS_NICE
+    setenv LD_PRELOAD /vendor/lib/libshim_camera_egl.so
     socket cammw_excal:ipc:9000 stream 0660 cameraserver camera
     socket cammw_excal:ipc:9001 stream 0660 cameraserver camera
 
